@@ -103,8 +103,20 @@
   text-align: center;
 }
 
-.collection-product-cards__price {
+.collection-product-cards__price-wrapper {
   margin: 1.6rem 0 0;
+}
+
+.collection-product-cards__scarcity-badge {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: #c27c2a;
+}
+
+.collection-product-cards__price {
+  margin: 0;
   font-size: calc(var(--font-heading-scale) * 2rem);
   font-weight: 700;
   font-size: 24px;

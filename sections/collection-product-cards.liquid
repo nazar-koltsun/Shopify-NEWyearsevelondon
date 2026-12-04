@@ -91,9 +91,15 @@
                   </h3>
                 {%- endif -%}
 
-                {%- if block.settings.price != blank -%}
-                  <p class="collection-product-cards__price">{{ block.settings.price | escape }}</p>
-                {%- endif -%}
+                <div class="collection-product-cards__price-wrapper">
+                  {%- if block.settings.scarcity_badge != blank -%}
+                    <p class="collection-product-cards__scarcity-badge">{{ block.settings.scarcity_badge | escape }}</p>
+                  {%- endif -%}
+  
+                  {%- if block.settings.price != blank -%}
+                    <p class="collection-product-cards__price">{{ block.settings.price | escape }}</p>
+                  {%- endif -%}
+                </div>
 
                 {%- if block.settings.subtitle != blank -%}
                   <p class="collection-product-cards__subtitle">{{ block.settings.subtitle | escape }}</p>
@@ -267,6 +273,11 @@
             "id": "title",
             "label": "Title",
             "default": "SILVER"
+          },
+          {
+            "type": "text",
+            "id": "scarcity_badge",
+            "label": "Scarcity badge"
           },
           {
             "type": "text",
