@@ -71,6 +71,10 @@
           "type": "description",
           "settings": {}
         },
+        "scarcity_badge": {
+          "type": "scarcity_badge",
+          "settings": {}
+        },
         "price": {
           "type": "price",
           "disabled": true,
@@ -144,6 +148,7 @@
         "vendor",
         "title",
         "description",
+        "scarcity_badge",
         "price",
         "variant_picker",
         "quantity_selector",
