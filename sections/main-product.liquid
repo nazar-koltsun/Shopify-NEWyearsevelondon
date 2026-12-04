@@ -107,6 +107,12 @@
                     </h2>
                   </a>
                 </div>
+              {%- when 'scarcity_badge' -%}
+                {%- if product.metafields.custom.scarcity_badge != blank -%}
+                  <p class="product__scarcity-badge" {{ block.shopify_attributes }}>
+                    {{ product.metafields.custom.scarcity_badge | escape }}
+                  </p>
+                {%- endif -%}
               {%- when 'price' -%}
                 <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
@@ -778,6 +784,11 @@
     {
       "type": "title",
       "name": "t:sections.main-product.blocks.title.name",
+      "limit": 1
+    },
+    {
+      "type": "scarcity_badge",
+      "name": "Scarcity label",
       "limit": 1
     },
     {

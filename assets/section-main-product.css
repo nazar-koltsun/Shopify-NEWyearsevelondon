@@ -1477,6 +1477,19 @@ a.product__text {
   }
 }
 
+.product__scarcity-badge {
+  margin-bottom: 0.2rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  color: #c27c2a;
+}
+
+.product__info-container > .product__scarcity-badge + * {
+  margin-top: 0;
+}
+
 .product-price-note {
   margin: 0;
   margin-bottom: 32px;
