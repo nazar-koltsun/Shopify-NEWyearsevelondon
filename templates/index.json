@@ -84,8 +84,8 @@
       "name": "SS - countdown timer 1",
       "settings": {
         "full_width": false,
-        "height": "120px",
-        "height_mobile": "120px",
+        "height": "130px",
+        "height_mobile": "130px",
         "no_image_bg_color": "#FFFFFF",
         "blur": true,
         "overlay_opacity": 100,
