@@ -9,6 +9,72 @@
  */
 {
   "sections": {
+    "ss_countdown_timer_1_fKtWFq": {
+      "type": "ss-countdown-timer-1",
+      "blocks": {
+        "text_8Gee43": {
+          "type": "text",
+          "settings": {
+            "heading": "<p>50% off spring collection</p>",
+            "color": "#ffffff",
+            "font_size": 30,
+            "richtext": "",
+            "richtext_color": "#ffffff",
+            "richtext_font_size": 14
+          }
+        },
+        "button_ajAQzE": {
+          "type": "button",
+          "settings": {
+            "button_text": "View Discounted Items",
+            "button_link": "",
+            "color": "#000000",
+            "background_color": "#ffffff",
+            "button_border_color": "#FFFFFF",
+            "border_radius": 50,
+            "font_size": 18,
+            "button_border_thickness": 0
+          }
+        },
+        "timer_TEFqdF": {
+          "type": "timer",
+          "settings": {
+            "year": "2024",
+            "month": "01",
+            "day": "01",
+            "hour": "00",
+            "minute": "00",
+            "hide_timer_on_completed": false,
+            "timer_completed_text": "",
+            "color": "#FFFFFF",
+            "days_text": "Days",
+            "hours_text": "Hours",
+            "minutes_text": "Minutes",
+            "seconds_text": "Seconds"
+          }
+        }
+      },
+      "block_order": [
+        "text_8Gee43",
+        "button_ajAQzE",
+        "timer_TEFqdF"
+      ],
+      "name": "SS - countdown timer 1",
+      "settings": {
+        "full_width": false,
+        "height": "120px",
+        "height_mobile": "500px",
+        "no_image_bg_color": "#FFFFFF",
+        "blur": true,
+        "overlay_opacity": 30,
+        "overlay_color": "#000000",
+        "border_radius": 15,
+        "lazy_load": true,
+        "background-color": "#ffffff",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "rich_text_FFyTRR": {
       "type": "rich-text",
       "blocks": {
@@ -307,6 +373,7 @@
     }
   },
   "order": [
+    "ss_countdown_timer_1_fKtWFq",
     "rich_text_FFyTRR",
     "custom_liquid_Tgz4EM",
     "collection_product_cards_JMcx6g",

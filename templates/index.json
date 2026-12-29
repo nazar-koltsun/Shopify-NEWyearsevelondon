@@ -85,7 +85,7 @@
       "settings": {
         "full_width": false,
         "height": "120px",
-        "height_mobile": "500px",
+        "height_mobile": "120px",
         "no_image_bg_color": "#FFFFFF",
         "blur": true,
         "overlay_opacity": 100,
