@@ -15,16 +15,17 @@
         "text_8Gee43": {
           "type": "text",
           "settings": {
-            "heading": "<p>50% off spring collection</p>",
-            "color": "#ffffff",
+            "heading": "<p>The celebrations begin in</p>",
+            "color": "#3D3F43",
             "font_size": 30,
             "richtext": "",
-            "richtext_color": "#ffffff",
+            "richtext_color": "#3D3F43",
             "richtext_font_size": 14
           }
         },
         "button_ajAQzE": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "View Discounted Items",
             "button_link": "",
@@ -39,14 +40,14 @@
         "timer_TEFqdF": {
           "type": "timer",
           "settings": {
-            "year": "2024",
-            "month": "01",
-            "day": "01",
-            "hour": "00",
+            "year": "2026",
+            "month": "12",
+            "day": "31",
+            "hour": "19",
             "minute": "00",
             "hide_timer_on_completed": false,
             "timer_completed_text": "",
-            "color": "#FFFFFF",
+            "color": "#3D3F43",
             "days_text": "Days",
             "hours_text": "Hours",
             "minutes_text": "Minutes",
@@ -62,12 +63,12 @@
       "name": "SS - countdown timer 1",
       "settings": {
         "full_width": false,
-        "height": "120px",
-        "height_mobile": "500px",
+        "height": "130px",
+        "height_mobile": "130px",
         "no_image_bg_color": "#FFFFFF",
         "blur": true,
-        "overlay_opacity": 30,
-        "overlay_color": "#000000",
+        "overlay_opacity": 100,
+        "overlay_color": "#FFFFFF",
         "border_radius": 15,
         "lazy_load": true,
         "background-color": "#ffffff",
