@@ -16,24 +16,14 @@
       "blocks": {
         "announcement_4yXTyd": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "LAST TICKETS REMAINING!",
-            "link": "https://www.newyearsevelondon.co.uk/collections/the-londoner-2025"
-          }
-        },
-        "announcement_JPNKie": {
-          "type": "announcement",
-          "disabled": true,
-          "settings": {
-            "text": "NEW YEAR'S EVE MASQUERADE BALL AND PARTY AT THE LONDONER",
-            "link": "shopify://collections/new-years-eve-at-the-londoner-2026"
+            "text": "LAST FEW TICKETS REMAINING — 31 DECEMBER, THE LONDONER",
+            "link": "https://www.newyearsevelondon.co.uk/collections/new-years-eve-at-the-londoner-2026"
           }
         }
       },
       "block_order": [
-        "announcement_4yXTyd",
-        "announcement_JPNKie"
+        "announcement_4yXTyd"
       ],
       "settings": {
         "color_scheme": "scheme-2",
